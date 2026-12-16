@@ -148,13 +148,16 @@ The **AI chatbot on the wiki** can help connect VirtuaTilt with most of the soft
 ![Virtuatilt-Logo](https://github.com/user-attachments/assets/008eb069-ae15-4c05-82a2-afc0d46a5155)
 
 
-![IMG_2743](https://github.com/user-attachments/assets/484b0356-e5ae-44af-a4c1-fae0f2190d20)
+![VirtuaTilt, Total Black Edition: front](Images/VirtuaTilt-Total-Black-front.jpg)
 
 
-![IMG_2745](https://github.com/user-attachments/assets/50fc271e-76d6-411f-baeb-eda057e05e55)
+![VirtuaTilt, Total Black Edition: front and right side](Images/VirtuaTilt-Total-Black-right-three-quarter.jpg)
 
 
-![IMG_2746](https://github.com/user-attachments/assets/45d21760-7bfc-4c8a-b96e-d5a9840cdbb7)
+![VirtuaTilt, Total Black Edition: front and left side](Images/VirtuaTilt-Total-Black-left-three-quarter.jpg)
 
 
-![IMG_2748](https://github.com/user-attachments/assets/2f9ffa84-7a34-46ba-9cd6-81d01bb7d1e9)
+![VirtuaTilt, Total Black Edition: right side](Images/VirtuaTilt-Total-Black-right-side.jpg)
+
+
+![VirtuaTilt, Total Black Edition: left side](Images/VirtuaTilt-Total-Black-left-side.jpg)
